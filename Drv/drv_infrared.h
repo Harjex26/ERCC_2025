@@ -1,0 +1,44 @@
+#ifndef __DRV_INFRARED_H
+#define __DRV_INFRARED_H
+
+#include "main.h"
+#include "drv_check.h"
+
+enum {
+    
+    LEFT_FORWARD = 0,//左前
+    RIGHT_FORWARD,//右前
+    LEFT_BACK,//左后
+    RIGHT_BACK//右后
+};
+
+enum {
+	
+	LEFT=0,//左
+	LEAD_LEFT=1,//左斜前
+	LF=2,//左前
+  RIGHT=3,//右
+	LEAD_RIGHT=4,//右斜前
+	RIGH=5//右前
+	
+};
+
+#define L_FORWARD_CHECK = (1 << LEFT_FORWARD);
+#define R_FORWARD_CHECK = (1 << RIGHT_FORWARD);
+#define L_BACK_CHECK = (1 << LEFT_BACK);
+#define R_BACK_CHECK = (1 << RIGHT_BACK);
+
+#define L_F ((SAFE << RIGHT_BACK)|(SAFE << LEFT_BACK)|(SAFE << RIGHT_FORWARD)|(DANGEROUS << LEFT_FORWARD))//0001
+#define R_F ((SAFE << RIGHT_BACK)|(SAFE << LEFT_BACK)|(DANGEROUS << RIGHT_FORWARD)|(SAFE << LEFT_FORWARD))//0010
+#define L_B ((SAFE << RIGHT_BACK)|(DANGEROUS << LEFT_BACK)|(SAFE << RIGHT_FORWARD)|(SAFE << LEFT_FORWARD))//0100
+#define R_B ((DANGEROUS << RIGHT_BACK)|(SAFE << LEFT_BACK)|(SAFE << RIGHT_FORWARD)|(SAFE << LEFT_FORWARD))//1000
+#define LF_RF ((SAFE << RIGHT_BACK)|(SAFE << LEFT_BACK)|(DANGEROUS << RIGHT_FORWARD)|(DANGEROUS << LEFT_FORWARD))//0011
+#define LB_RB ((DANGEROUS << RIGHT_BACK)|(DANGEROUS << LEFT_BACK)|(SAFE << RIGHT_FORWARD)|(SAFE << LEFT_FORWARD))//1100
+#define LF_LB ((SAFE << RIGHT_BACK)|(DANGEROUS << LEFT_BACK)|(SAFE << RIGHT_FORWARD)|(DANGEROUS << LEFT_FORWARD))//0101
+#define RF_RB ((DANGEROUS << RIGHT_BACK)|(SAFE << LEFT_BACK)|(DANGEROUS << RIGHT_FORWARD)|(SAFE << LEFT_FORWARD))//1010
+
+extern uint8_t infrared_check[4];
+
+uint8_t infrared_detection(void);
+
+#endif

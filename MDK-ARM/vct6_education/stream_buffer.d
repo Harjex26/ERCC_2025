@@ -1,0 +1,14 @@
+vct6_education\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c
+vct6_education\stream_buffer.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+vct6_education\stream_buffer.o: D:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+vct6_education\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+vct6_education\stream_buffer.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+vct6_education\stream_buffer.o: ../Core/Inc/FreeRTOSConfig.h
+vct6_education\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+vct6_education\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+vct6_education\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+vct6_education\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+vct6_education\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+vct6_education\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+vct6_education\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+vct6_education\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stream_buffer.h

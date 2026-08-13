@@ -1,0 +1,13 @@
+vct6_education\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+vct6_education\heap_4.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+vct6_education\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+vct6_education\heap_4.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+vct6_education\heap_4.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+vct6_education\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+vct6_education\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+vct6_education\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+vct6_education\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+vct6_education\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+vct6_education\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+vct6_education\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+vct6_education\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
