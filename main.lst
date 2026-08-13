@@ -1,0 +1,58 @@
+C51 COMPILER V9.60.7.0   MAIN                                                              11/08/2025 03:02:22 PAGE 1   
+
+
+C51 COMPILER V9.60.7.0, COMPILATION OF MODULE MAIN
+OBJECT MODULE PLACED IN main.obj
+COMPILER INVOKED BY: D:\Keil5\C51\BIN\C51.EXE Main\main.c OPTIMIZE(8,SPEED) BROWSE INCDIR(.\Delay;.\Motor;.\Uart) DEBUG 
+                    -OBJECTEXTEND PRINT(.\main.lst) TABS(2) OBJECT(main.obj)
+
+line level    source
+
+   1          #include "uart.h"
+   2          
+   3          #define ATTACK_LENGTH  60000
+   4          #define CD_LENGTH      40000
+   5          
+   6          void main()
+   7          {
+   8   1        Uart_Init();
+   9   1        InitTimer0();
+*** WARNING C206 IN LINE 9 OF Main\main.c: 'InitTimer0': missing function-prototype
+  10   1        LED=1;
+  11   1        Attack=1;
+  12   1        while(1)
+  13   1        { 
+  14   2          if(!Attack) attack_tick++;//¹¥»÷Ê±³¤ÀÛ¼Æ
+  15   2          if(attack_tick>=ATTACK_LENGTH) //¹¥»÷Ê±³¤´ïµ½ãÐÖµ
+  16   2          {
+  17   3            attack_tick=0;
+  18   3            attack_CD=CD_LENGTH;//¹¥»÷¼ä¸ô
+  19   3            Attack=1;//Í£Ö¹¹¥»÷
+  20   3            LED=1;
+  21   3          }
+  22   2          else if(attack_CD!=0)
+  23   2          {
+  24   3            attack_tick=0;
+  25   3            attack_CD--;
+  26   3            Attack=1;//Í£Ö¹¹¥»÷
+  27   3            LED=1;
+  28   3          }
+  29   2        }
+  30   1      }
+  31          
+  32          //ºì ×Ø ºÚ ³È
+  33          //5V GND X3 X6
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =     82    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =   ----    ----
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  0 ERROR(S)
